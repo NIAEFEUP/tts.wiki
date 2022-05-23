@@ -1,3 +1,7 @@
+## Overview
+
+TailwindCSS is a utility-first CSS framework packed with classes like flex, pt-4, and text-center that can be composed to build any design, directly in your markup. You can also extract and integrate tailwind classes with your CSS. Usability is similar to bootstrap, except Tailwind _does not make design choices for you_.
+
 ## Helpful websites
 
 - [Tailwind CSS](https://tailwindcss.com): TailwindCSS website.
