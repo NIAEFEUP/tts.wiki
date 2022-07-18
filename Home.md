@@ -5,3 +5,9 @@ Time Table Scheduler ([TTS](https://ni.fe.up.pt/tts)) is a very useful tool that
 Further major releases include plans of integrating another NIAFEUP project: **FEUP Exchange**, where students can request changes to their schedule in a helpful and intuitive manner.
 
 On the right side you can find a table of contents that helps you navigate the wiki section, that contains documentation and other useful resources related to the project.
+
+[home]: https://github.com/NIAEFEUP/tts-revamp-fe/wiki/Home
+[resources]: https://github.com/NIAEFEUP/tts-revamp-fe/wiki/Resources
+[contributing]: https://github.com/NIAEFEUP/tts-revamp-fe/wiki/Contributing
+[code-structure]: https://github.com/NIAEFEUP/tts-revamp-fe/wiki/Code-Structure
+[code-schema]: https://github.com/NIAEFEUP/tts-revamp-fe/wiki/Code-Schema

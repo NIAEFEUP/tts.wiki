@@ -1,6 +1,6 @@
 ### Are you lost? 🏡
 
-[Click here to go back home]([[Home]])
+[Click here to go back home]([home])
 
 ### Want to contribute to this Wiki? 🌀
 
