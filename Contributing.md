@@ -1,9 +1,11 @@
-# Contributing to TTS/FE
+## Contributing to TTS/FE
 
-## Issues
+TTS/FE belongs to NIAEFEUP, which means only members should contribute towards the code. However, other users are free to [submitting suggestions or bugs](#Submitting-Bugs-and-Suggestions).
 
-## Submitting Bugs and Suggestions
+### Issues
 
-## Committing Guidelines
+### Submitting Bugs and Suggestions
 
-## Branching Guidelines
+### Committing Guidelines
+
+### Branching Guidelines
