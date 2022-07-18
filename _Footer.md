@@ -1,6 +1,6 @@
 ### Are you lost? 🏡
 
-[Click here to go back home]([home])
+[Click here to go back home]([https://github.com/NIAEFEUP/tts-revamp-fe/wiki/Home])
 
 ### Want to contribute to this Wiki? 🌀
 
