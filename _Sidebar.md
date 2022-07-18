@@ -1,6 +1,6 @@
 **Documentation**
 
-- [[Code Schema]]
+- [[Code Structure]]
 
 **Resources**
 
