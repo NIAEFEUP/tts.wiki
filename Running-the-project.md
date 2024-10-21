@@ -6,12 +6,12 @@ If you look into the [docker-compose.yaml](https://github.com/NIAEFEUP/tts-fe/bl
 
 In order to run with docker you should do the following commands:
 
-- `./build.sh dev`
+1. `./build.sh dev`
 
-- `./dev.sh`
+2. `./dev.sh`
 
 # Baremetal with npm
 
-- `npm install`
+1. `npm install`
 
-- `npm run dev`
+2. `npm run dev`
