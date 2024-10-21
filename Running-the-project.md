@@ -1,4 +1,4 @@
-In this page you will be able to find extensive details in order for being able to run the project.
+In this page you will be able to find extensive details in order for being able to run the project as well as some other explanations about the structure itself and environment variables.
 
 # Docker
 
