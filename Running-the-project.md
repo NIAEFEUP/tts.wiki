@@ -2,6 +2,8 @@ In this page you will be able to find extensive details in order for being able 
 
 `cp .env.example .env`
 
+If you are running this on `WSL` make sure that the formats are of LF instead of CRLF.
+
 # Docker
 
 If you look into the [docker-compose.yaml](https://github.com/NIAEFEUP/tts-fe/blob/develop/docker-compose.yaml) you will be able to see that there are two containers, the development one (*which you will use*) and the production one.
