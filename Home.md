@@ -4,4 +4,4 @@ This wiki will serve as a guide to explain the structure as well as design choic
 
 - [Running the project](https://github.com/NIAEFEUP/tts-fe/wiki/Running-the-project)
 
-- [File structure](https://github.com/NIAEFEUP/tts-fe/wiki/Running-the-project)
+- [File structure](https://github.com/NIAEFEUP/tts-fe/wiki/File-Structure)
