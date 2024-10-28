@@ -1,10 +1,18 @@
 This page will include detailed information about the most important states and variables that we use in the app.
 
-## Do you see the classes selected in the dropdowns as well as the buttons with the icon numbers on it in the image below?
+### We have 2 main data structures related to where course information is stored
+
+- `Multiple options` $\rightarrow$ Used to store the chosen classes for the courses picked by the user according to the selected option (icon clicked)
+
+- `Picked courses` $\rightarrow$ Used to store the courses that the user chose on the `CoursePicker` modal.
+
+Below we are going to describe in more detail these two states.
+
+### Do you see the classes selected in the dropdowns as well as the buttons with the icon numbers on it in the image below?
 
 ![image](https://github.com/user-attachments/assets/74806357-2717-4fd5-9761-2442e265724b)
 
-## How are we able to store that inside of the code?´
+### How are we able to store that inside of the code?´
 
 We have a variable called `multipleOptions`, which is an array of `Options`. 
 
@@ -14,14 +22,14 @@ This `multipleOptions` is used to determine the slots picked for each course dep
 type MultipleOptions = Array<Option>
 ```
 
-### What does each position of the array represent?
+#### What does each position of the array represent?
 
 - The first position of the array corresponds to when the user has the button with the icon of number 1 selected.
 - The second position of the array corresponds to when the user has the button with the icon of number 2 selected.
 - The third position of the array corresponds to when the user has the button with the icon of number 3 selected.
 - And so on ...
 
-### Now that we know what each position represents, what does the `Option` value in that position represent?
+#### Now that we know what each position represents, what does the `Option` value in that position represent?
 
 ```js
 type Option = {
@@ -36,7 +44,7 @@ type Option = {
 
 - The `course_options` attribute is an array related to the courses that the user chose. In the example of the image, that specific array will contain the an entry for AC, another for DS, another for SDLE, another for AC and another for PRI.
 
-### And what about the `CourseOption` type?
+#### And what about the `CourseOption` type?
 
 ```js
 type CourseOption = {
