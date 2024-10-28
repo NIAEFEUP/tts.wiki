@@ -32,6 +32,8 @@ type Option = {
 
 - It specifies the id, the name and the icon. In the case of the first option, which is the one selected in the image the name is `"Horário 1"`
 
+- The `course_options` attribute is an array related to the courses that the user chose. In the example of the image, that specific array will contain the an entry for AC, another for DS, another for SDLE, another for AC and another for PRI.
+
 ### And what about the `CourseOption` type?
 
 ```js
