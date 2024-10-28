@@ -47,3 +47,9 @@ type CourseOption = {
   hide: Array<lesson_type>,
 }
 ```
+
+- The `picked_class_id` field specified the id of the class (e.g. 1MEIC01, 1MEIC02) that the user has chosen. If the user didn't choose any class, the value should be `null`.
+
+- The `locked` field is to determine if the option can be changed or not. As expected, if the value of `locked` is `true`, it will mean that that option cannot be changed.
+
+- The `filteredTeachers` controls the value for the professors filters in the dropdown
