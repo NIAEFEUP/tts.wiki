@@ -3,3 +3,5 @@ Time Table Scheduler ([TTS](tts.niaefeup.pt)) is a very useful tool that **helps
 This wiki will serve as a guide to explain the structure as well as design choices.
 
 - [Running the project](https://github.com/NIAEFEUP/tts-fe/wiki/Running-the-project)
+
+- [File structure](https://github.com/NIAEFEUP/tts-fe/wiki/Running-the-project)
