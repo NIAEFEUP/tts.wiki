@@ -1,0 +1,1 @@
+This page will include detailed information about the most important states and variables that we use in the app.
