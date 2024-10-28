@@ -6,7 +6,9 @@ This page will include detailed information about the most important states and 
 
 ## How are we able to store that inside of the code?´
 
-We have a variable called `multipleOptions`, which is an array of `Options`.
+We have a variable called `multipleOptions`, which is an array of `Options`. 
+
+This `multipleOptions` is used to determine the slots picked for each course depending on the selected option (aka the icon selected)
 
 ```js
 type MultipleOptions = Array<Option>
