@@ -12,11 +12,19 @@ The goal is for you to get a better understanding of the workings inside of the 
 
 # 1. Selecting options is not working
 
-Right now, if you click on the buttons
+The desired functionality is the one described in the video.
 
 ![2024-10-30 14-44-49](https://github.com/user-attachments/assets/2fc1bf29-f9af-4e91-a503-e58594032501)
 
+**Hints**:
+
+- You should find where a variable called `selectedOptions` is defined and understand what is wrong with its definition.
+
 # 2. Changing option name is not working
 
+![2024-10-30 15-04-49](https://github.com/user-attachments/assets/785639d0-090b-4690-9247-430dd51c55be)
+
 # 3. When a course is selected in the `CoursePicker` the course units are not showing.
+
+![2024-10-30-15-08-17](https://github.com/user-attachments/assets/27b84f15-8078-4fa7-bd79-47dd4920df14)
 
