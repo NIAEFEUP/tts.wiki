@@ -26,6 +26,16 @@ The desired functionality is the one described in the video.
 
 ![2024-10-30 15-04-49](https://github.com/user-attachments/assets/785639d0-090b-4690-9247-430dd51c55be)
 
+- Inside the `SelectedOptionController.tsx`, there is a variable named `optionName` whose value is displayed as the name
+
+- You should see the `renameOptionName` function and see that it alters the `multipleOptions` changing the name of the option.
+
+- Thus you should create a way to update the optionName value with the correct one (which is `multipleOptions[selectedOption].name`). What is the react function that enables us to run a function when a value changes? 
+
+- Now, after updating the the optionName value when `multipleOptions` changes, you should also update its value when the `selectedOption` variable name changes because as of now if you try to select a certain option you will see that the name will not change smoothly. 
+
+- You can add multiple dependencies to a `useEffect` array.
+
 # 3. When a course is selected in the `CoursePicker` the course units are not showing.
 
 ![2024-10-30-15-08-17](https://github.com/user-attachments/assets/27b84f15-8078-4fa7-bd79-47dd4920df14)
