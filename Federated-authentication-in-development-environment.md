@@ -51,3 +51,7 @@ This is the `rootCA.crt` file.
 This is the `server.key` file, which is the private key for the certificate. The certificate is already set inside the `nginx` folder in the backend.
 
 Add the `server.key` file to the `nginx/cert` folder on the backend.
+
+## 3. Turning on the frontend and backend
+
+> Currently, the frontend must be already running when the turning on the backend.
