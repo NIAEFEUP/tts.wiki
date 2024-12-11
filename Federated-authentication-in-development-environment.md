@@ -1,1 +1,21 @@
-This page will contain instructions on how to be able to test and use the federated authentication functionality in the development environment.
+## 1. Add an entry to the `hosts` of your PC with a redirect between `tts-dev.niaefeup.pt` to `localhost`
+
+### Linux
+
+Add the following line to the `/etc/hosts` file:
+
+```bash
+127.0.0.1 tts-dev.niaefeup.pt
+```
+
+### MacOSX
+
+Add the following line to the `/etc/hosts` file:
+
+```bash
+127.0.0.1 tts-dev.niaefeup.pt
+```
+
+### Windows
+
+Follow [this guide](https://www.hostinger.com/tutorials/how-to-edit-hosts-file).
