@@ -36,6 +36,18 @@ The certificate files are available in the [NIAEFEUP Google Drive Folder](https:
 
 This is the `rootCA.crt` file. 
 
+#### 2.1.1. Chromium based browsers (Arc, Brave, Chrome)
+
+1. Access the security settings by typing `chrome://settings/security` to the url.
+
+2. Click on `Manage certificates`
+
+3. Import the certificate using the `rootCA.crt` file.
+
+#### 2.1.2. Firefox
+
 ### 2.2. Add certificate to the backend
 
 This is the `server.key` file, which is the private key for the certificate. The certificate is already set inside the `nginx` folder in the backend.
+
+Add the `server.key` file to the `nginx/cert` folder on the backend.
