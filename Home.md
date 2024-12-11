@@ -10,6 +10,8 @@ In this wiki you will be able to find the following information:
 
 <hr>
 
+- [Federated authentication in development mode](https://github.com/NIAEFEUP/tts-fe/wiki/Federated-authentication-in-development-environment)
+
 - [Running the project](https://github.com/NIAEFEUP/tts-fe/wiki/Running-the-project)
 
 - [File structure](https://github.com/NIAEFEUP/tts-fe/wiki/File-Structure)
