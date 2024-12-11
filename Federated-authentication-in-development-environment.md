@@ -1,4 +1,6 @@
-## 1. Add an entry to the `hosts` of your PC with a redirect between `tts-dev.niaefeup.pt` to `localhost`
+## 1. Add an entry to the `hosts` of your PC with a redirect between `tts-dev.niaefeup.pt` to `127.0.0.1`
+
+By adding this, every time you type `tts-dev.niaefeup.pt` on the browser, it will redirect to the `localhost` in order for us to access the `localhost` container that way.
 
 ### Linux
 
