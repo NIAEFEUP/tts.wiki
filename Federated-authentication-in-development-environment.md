@@ -21,3 +21,21 @@ Add the following line to the `/etc/hosts` file:
 ### Windows
 
 Follow [this guide](https://www.hostinger.com/tutorials/how-to-edit-hosts-file).
+
+## 2. Add certificates
+
+In order to use federated authentication we need to have a valid [Fully Qualified Domain Name](https://en.wikipedia.org/wiki/Fully_qualified_domain_name) and we need to support HTTPS.
+
+In order to support HTTPS, we need to have a certificate in the backend.
+
+That certificate needs to be signed by a Certificate Authority (CA). Due to this, we have to add a new CA to the browser.
+
+The certificate files are available in the [NIAEFEUP Google Drive Folder](https://drive.google.com/drive/u/1/folders/1sa9hM8bZiPcnKwsBvz-ARY9KKPW2mb9p).
+
+### 2.1. Add certificate authority to the browser
+
+This is the `rootCA.crt` file. 
+
+### 2.2. Add certificate to the backend
+
+This is the `server.key` file, which is the private key for the certificate. The certificate is already set inside the `nginx` folder in the backend.
