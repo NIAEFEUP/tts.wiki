@@ -52,6 +52,10 @@ This is the `server.key` file, which is the private key for the certificate. The
 
 Add the `server.key` file to the `nginx/cert` folder on the backend.
 
-## 3. Turning on the frontend and backend
+## 3.
+
+## 4. Change the `VITE_APP_BACKEND_URL` to `https://tts-dev.niaefeup.pt/api` in the `.env` file on the frontend.
+
+## 5. Turning the frontend and backend on
 
 > Currently, the frontend must be already running when the turning on the backend.
