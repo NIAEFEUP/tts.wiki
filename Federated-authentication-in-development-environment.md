@@ -54,6 +54,12 @@ This is the `server.key` file, which is the private key for the certificate. The
 
 Add the `server.key` file to the `nginx/cert` folder on the backend.
 
+## 3. Add your sigarra credentials to the `.env.dev`
+
+![image](https://github.com/user-attachments/assets/9d8fa955-aee0-4d8a-8daf-743ec4c5d8e6)
+
+> The `SIGARRA_USERNAME` is the mecanographical number not including up (for example, `202112345` instead of `up202112345`)
+
 ## 4. Change the backend url on the frontend
 
 Change the `VITE_APP_BACKEND_URL` to `https://tts-dev.niaefeup.pt/api` in the `.env` file on the frontend.
