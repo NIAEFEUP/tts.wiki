@@ -60,10 +60,16 @@ Add the `server.key` file to the `nginx/cert` folder on the backend.
 
 > The `SIGARRA_USERNAME` is the mecanographical number not including up (for example, `202112345` instead of `up202112345`)
 
-## 4. Change the backend url on the frontend
+## 4. Add the oidc secret
+
+![image](https://github.com/user-attachments/assets/aed1e43a-b71f-4186-a222-57dcf05c1992)
+
+Ask the project coordinator or someone that has these credentials
+
+## 5. Change the backend url on the frontend
 
 Change the `VITE_APP_BACKEND_URL` to `https://tts-dev.niaefeup.pt/api` in the `.env` file on the frontend.
 
-## 5. Turning the frontend and backend on
+## 6. Turning the frontend and backend on
 
 > Currently, the frontend must be already running when the turning on the backend.
