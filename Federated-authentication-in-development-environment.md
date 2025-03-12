@@ -1,3 +1,5 @@
+You have turn the frontend up before the backend
+
 ## 1. Add an entry to the `hosts` of your PC with a redirect between `tts-dev.niaefeup.pt` to `127.0.0.1`
 
 By adding this, every time you type `tts-dev.niaefeup.pt` on the browser, it will redirect to the `localhost` in order for us to access the `localhost` container that way.
@@ -51,8 +53,6 @@ This is the `rootCA.crt` file.
 This is the `server.key` file, which is the private key for the certificate. The certificate is already set inside the `nginx` folder in the backend.
 
 Add the `server.key` file to the `nginx/cert` folder on the backend.
-
-## 3.
 
 ## 4. Change the backend url on the frontend
 
