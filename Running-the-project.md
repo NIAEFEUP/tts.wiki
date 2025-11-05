@@ -62,3 +62,6 @@ OIDC_RP_CLIENT_SECRET=Ask the team for the value
 SIGARRA_USERNAME=Your UP Number: ex 202208817
 SIGARRA_PASSWORD=Your pass
 ```
+
+#### Make federated auth work
+The steps for this are in [Federated authentication in development environment](https://github.com/NIAEFEUP/tts-fe/wiki/Federated-authentication-in-development-environment)
