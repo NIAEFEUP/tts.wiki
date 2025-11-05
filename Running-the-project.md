@@ -81,3 +81,4 @@ docker compose up
 ```
 
 If all went well you should be able to access the website @ https://tts-dev.niaefeup.pt/planner
+
