@@ -63,7 +63,7 @@ SIGARRA_USERNAME=Your UP Number: ex 202208817
 SIGARRA_PASSWORD=Your pass
 ```
 
-#### Make federated auth work
+### Make federated auth work
 The steps for this are in [Federated authentication in development environment](https://github.com/NIAEFEUP/tts-fe/wiki/Federated-authentication-in-development-environment)
 (we have already done steps 3 and 4 from that tutorial by changing the .env.dev)
 
