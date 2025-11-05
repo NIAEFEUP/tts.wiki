@@ -2,6 +2,14 @@ In this page you will be able to find extensive details in order for being able 
 
 `cp .env.example .env`
 
+Change the following env variables VITE_APP_SEMESTER and VITE_APP_BACKEND_URL, if you are using this for the first semester and with the backend running locally use the following values:
+
+```bash
+VITE_APP_SEMESTER=1
+VITE_APP_BACKEND_URL=https://tts-dev.niaefeup.pt/api
+```
+
+
 ### If you are running this on `WSL` make sure that the formats are of LF instead of CRLF.
 
 # Docker
