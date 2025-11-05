@@ -44,3 +44,21 @@ After running the frontend you can acess it at:
 ```bash
 http://localhost:3100/
 ```
+
+## Running the Backend
+
+### Create your .env.dev
+
+```bash
+cd django/
+cp .env.example .env.dev
+```
+
+Change the following env vars OIDC_RP_CLIENT_ID, OIDC_RP_CLIENT_SECRET, SIGARRA_USERNAME, SIGARRA_PASSWORD.
+
+```bash
+OIDC_RP_CLIENT_ID=Ask the team for the value
+OIDC_RP_CLIENT_SECRET=Ask the team for the value
+SIGARRA_USERNAME=Your UP Number: ex 202208817
+SIGARRA_PASSWORD=Your pass
+```
