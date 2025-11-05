@@ -33,3 +33,11 @@ chmod u+x ./dev.sh
 1. `npm install`
 
 2. `npm run dev`
+
+
+### Acess the frontend
+
+After running the frontend you can acess it at:
+```bash
+http://localhost:3100/
+```
