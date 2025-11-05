@@ -26,7 +26,7 @@ In order to run with docker you should do the following commands:
 
 2. `./dev.sh`
 
-If you have any trouble running the script related to permissions try
+If you have any trouble running the script it is likely due to permissions try:
 
 ```bash
 chmod u+x ./dev.sh
