@@ -16,7 +16,7 @@ VITE_APP_BACKEND_URL=https://tts-dev.niaefeup.pt/api
 ### If you are running this on `WSL` make sure that the formats are of LF instead of CRLF.
 
 You can build the frontend either with docker or directly with npm both are fine choose the one you prefer.
-# Docker
+#### Docker
 
 If you look into the [docker-compose.yaml](https://github.com/NIAEFEUP/tts-fe/blob/develop/docker-compose.yaml) you will be able to see that there are two containers, the development one (*which you will use*) and the production one.
 
@@ -31,7 +31,7 @@ If you have any trouble running the script it is likely due to permissions try:
 ```bash
 chmod u+x ./dev.sh
 ```
-# Baremetal with npm
+#### Baremetal with npm
 
 1. `npm install`
 
