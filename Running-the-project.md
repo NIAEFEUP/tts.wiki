@@ -22,6 +22,11 @@ In order to run with docker you should do the following commands:
 
 2. `./dev.sh`
 
+If you have any trouble running the script try
+
+```bash
+chmod u+x ./dev.sh
+```
 # Baremetal with npm
 
 1. `npm install`
