@@ -26,7 +26,7 @@ In order to run with docker you should do the following commands:
 
 2. `./dev.sh`
 
-If you have any trouble running the script try
+If you have any trouble running the script related to permissions try
 
 ```bash
 chmod u+x ./dev.sh
@@ -38,7 +38,7 @@ chmod u+x ./dev.sh
 2. `npm run dev`
 
 
-### Acess the frontend
+### Access the frontend
 
 After running the frontend you can acess it at:
 ```bash
