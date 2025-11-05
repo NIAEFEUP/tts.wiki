@@ -65,7 +65,7 @@ SIGARRA_PASSWORD=Your pass
 
 #### Make federated auth work
 The steps for this are in [Federated authentication in development environment](https://github.com/NIAEFEUP/tts-fe/wiki/Federated-authentication-in-development-environment)
-(some steps of that tutorial you have already done like changing the .env.dev)
+(steps 3 and 4 from that tutorial we have already done by changing the .env.dev)
 
 ### Seed the DB
 To actually have the data that tts uses for courses, course units , classes etc you have to place a database.db file inside of django/tts_be, that file is in the google drive if you don't have access to it or can't find it talk to the team. 
