@@ -54,18 +54,29 @@ cd django/
 cp .env.example .env.dev
 ```
 
-Change the following env vars OIDC_RP_CLIENT_ID, OIDC_RP_CLIENT_SECRET, SIGARRA_USERNAME, SIGARRA_PASSWORD.
+Change the following env vars SIGARRA_USERNAME, SIGARRA_PASSWORD.
 
 ```bash
-OIDC_RP_CLIENT_ID=Ask the team for the value
-OIDC_RP_CLIENT_SECRET=Ask the team for the value
-SIGARRA_USERNAME=Your UP Number: ex 202208817
+SIGARRA_USERNAME=Your UP Number: ex 202208218
 SIGARRA_PASSWORD=Your pass
 ```
+If you don’t plan to use federated authentication, you don’t need to set `OIDC_RP_CLIENT_ID` or `OIDC_RP_CLIENT_SECRET`.  
+Simply set:
+
+```bash
+FEDERATED_AUTH=0
+``
+
+If you want to use federated authentication set those vars and do the next step
+```
+OIDC_RP_CLIENT_ID=Ask the team for the value
+OIDC_RP_CLIENT_SECRET=Ask the team for the value
+``
 
 ### Make federated auth work
 The steps for this are in [Federated authentication in development environment](https://github.com/NIAEFEUP/tts-fe/wiki/Federated-authentication-in-development-environment)
 (we have already done steps 3 and 4 from that tutorial by changing the .env.dev)
+
 
 ### Seed the DB
 To actually have the data that tts uses for courses, course units, classes, etc., you have to place a `database.db` file inside the folder `django/tts_be`. This file can be encountered in Google Drive through this [link](https://drive.google.com/drive/folders/17vEa8E6kUp3EiIO7f4zYzcua2g-zZKeP?usp=drive_link). This link is only accessible to NIAEFEUP members.
