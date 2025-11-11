@@ -72,7 +72,8 @@ If you want to use federated authentication set those vars and do the next step
 ```
 OIDC_RP_CLIENT_ID=Ask the team for the value
 OIDC_RP_CLIENT_SECRET=Ask the team for the value
-``
+```
+
 
 ### Make federated auth work
 The steps for this are in [Federated authentication in development environment](https://github.com/NIAEFEUP/tts-fe/wiki/Federated-authentication-in-development-environment)
