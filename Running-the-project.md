@@ -65,7 +65,8 @@ Simply set:
 
 ```bash
 FEDERATED_AUTH=0
-``
+```
+
 
 If you want to use federated authentication set those vars and do the next step
 ```
