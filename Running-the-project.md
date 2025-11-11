@@ -68,7 +68,7 @@ The steps for this are in [Federated authentication in development environment](
 (we have already done steps 3 and 4 from that tutorial by changing the .env.dev)
 
 ### Seed the DB
-To actually have the data that tts uses for courses, course units , classes etc you have to place a database.db file inside of django/tts_be, that file is in the google drive if you don't have access to it or can't find it talk to the team. 
+To actually have the data that tts uses for courses, course units, classes, etc., you have to place a `database.db` file inside the folder `django/tts_be`. This file can be encountered in Google Drive through this [link](https://drive.google.com/drive/folders/17vEa8E6kUp3EiIO7f4zYzcua2g-zZKeP?usp=drive_link). This link is only accessible to NIAEFEUP members.
 
 ### Build Backend
 
