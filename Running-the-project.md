@@ -79,7 +79,17 @@ docker compose build
 ### Run Backend
 ```bash
 docker compose up
+# or
+./scripts/exec.sh
 ```
 
 If all went well you should be able to access the website @ https://tts-dev.niaefeup.pt/planner
 
+### Marketplace Scripts
+
+Some scripts are included to create and modify data relative to Exchange. These are present in the folder `/scripts/marketplace/` and they behave as described below:
+
+- `mock_data.sh` - Populates the database with mock data for the marketplace exchange, as well as defines the current exchange admin to the user with the mechanography number specified in the command-line argument (`./mock_data.sh 202300001` sets the user with number `202300001` as the admin). The exchanges that are filled in respect only the course units of the 1st semester of the 3rd year at L.EIC. It is recommended to login as a 3rd year student to use these values (for example, using the `change_login.sh` script, using the number `202405731` or any of the ones commented in the `mock_data.sql` file).
+> [!WARNING]
+> This script will erase your current values in multiple tables, including `marketplace_exchange` and `direct_exchange`. Please verify if the current rows can be erased before executing the script.
+- `change_login.sh` - Changes the mechanography number to the one specified as a command-line argument (`./change_login.sh 202300001` sets the logged in user number to 202300001). To work properly, you must have already logged in with federated authentication. After using the script, this change will persist between logins, and to reset, you need to delete the tuple present in the table `auth_user` of the database.
