@@ -68,8 +68,9 @@ FEDERATED_AUTH=0
 ```
 
 
-If you want to use federated authentication set those vars and do the next step
+If you want to use federated authentication set the following vars and do the next step 
 ```
+FEDERATED_AUTH=1
 OIDC_RP_CLIENT_ID=Ask the team for the value
 OIDC_RP_CLIENT_SECRET=Ask the team for the value
 ```
