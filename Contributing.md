@@ -1,5 +1,3 @@
-# Contributing
-
 The full contributing guide lives alongside the code so it's always in sync with the `develop` branch:
 
 **[→ CONTRIBUTING.md](https://github.com/NIAEFEUP/tts-fe/blob/develop/.github/CONTRIBUTING.md)**
