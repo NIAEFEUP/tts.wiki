@@ -1,49 +1,96 @@
-This is a wiki page containing a guide about the workshop for newcomers.
+# Newcomer Workshop 2025
 
-The workshop will consist of you trying to solve the bugs that we introduced by design.
+Welcome! This workshop gets you inside the TTS codebase by fixing three real bugs that were introduced on purpose. Each bug teaches you a core React concept. By the end you will have used `useState`, `useEffect`, and a custom hook with `useSWR`.
 
-The goal is for you to get a better understanding of the workings inside of the project. 
+Before starting, read the [File Structure](File-Structure) page — especially the React primer at the top.
 
-Some of the steps of the workshop have hints with the goal of trying to make you better understand of what you need to do.
+---
 
-# 0. How to start?
+## Setup
 
-1. `git clone git@github.com:NIAEFEUP/tts-fe.git`
+Follow the full setup in [Running the project](Running-the-project). The short version:
 
-2. `git checkout newcomer-workshop`
+```bash
+# 1. Clone the repo (if you haven't already)
+git clone git@github.com:NIAEFEUP/tts-fe.git
+cd tts-fe
 
-# 1. Selecting options is not working
+# 2. Switch to the workshop branch
+git checkout newcomer-workshop-2025
 
-The desired functionality is the one described in the video.
+# 3. Copy the env file and fill in VITE_APP_BACKEND_URL
+cp .env.example .env
 
-![2024-10-30 14-44-49](https://github.com/user-attachments/assets/2fc1bf29-f9af-4e91-a503-e58594032501)
+# 4. Run the app
+npm install
+npm run dev
+```
 
-**Hints**:
+Open `http://localhost:3100` in your browser. You should see the TTS planner — but it's broken in three ways. Your job is to find and fix each one.
 
-- You should find where a variable called `selectedOptions` is defined and understand what is wrong with its definition.
+---
 
-# 2. Changing option name is not working
+## Bug 1 — Switching between options does nothing
 
-![2024-10-30 15-04-49](https://github.com/user-attachments/assets/785639d0-090b-4690-9247-430dd51c55be)
+**What you see:** The planner has multiple timetable "options" (Option 1, Option 2, …). Clicking a different option should update the schedule shown on screen. But nothing happens — it always shows Option 1 no matter which one you click.
 
-- Inside the `SelectedOptionController.tsx`, there is a variable named `optionName` whose value is displayed as the name
+**What to investigate:** Find where `selectedOption` is defined. It should be a piece of React state whose value changes when the user clicks a different option.
 
-- You should see the `renameOptionName` function and see that it alters the `multipleOptions` changing the name of the option.
+**Hints:**
+- Open `src/contexts/CombinedProvider.tsx`.
+- Look for `selectedOption`. It should be defined with `useState`. Is it?
+- A `useState` call looks like this: `const [value, setValue] = useState(initialValue)`.
+- The initial value should come from `StorageAPI.getSelectedOptionStorage()`.
 
-- Thus you should create a way to update the optionName value with the correct one (which is `multipleOptions[selectedOption].name`). What is the react function that enables us to run a function when a value changes? 
+**Concept practised:** `useState` — how React tracks values that change over time.
 
-- Now, after updating the the optionName value when `multipleOptions` changes, you should also update its value when the `selectedOption` variable name changes because as of now if you try to select a certain option you will see that the name will not change smoothly. 
+---
 
-- You can add multiple dependencies to a `useEffect` array.
+## Bug 2 — The course list is always empty
 
-# 3. When a course is selected in the `CoursePicker` the course units are not showing.
+**What you see:** When you open the "Unidades Curriculares" modal and select a course (major), no course units appear. The list stays empty.
 
-![2024-10-30-15-08-17](https://github.com/user-attachments/assets/27b84f15-8078-4fa7-bd79-47dd4920df14)
+**What to investigate:** The component that shows courses is `CoursePicker`. It should be fetching course units from the backend using a custom hook. Find where that fetch is supposed to happen.
 
-**Hints**:
+**Hints:**
+- Open `src/components/planner/sidebar/sessionController/CoursePicker.tsx`.
+- Find the line that defines `courseUnits` and `loadingCourseUnits`. What is it returning right now?
+- It should be calling a hook called `useCourseUnits`. Look at `src/hooks/` — does that file exist?
+- If it doesn't exist, you need to create it. It should use `useSWR` to call `getCoursesByMajorId(id)` from the API.
+- Look at an existing hook like `src/hooks/useVerifyCourseUnitHashes.tsx` for an example of how `useSWR` is used.
+- The API function you need is `getCoursesByMajorId` from `src/api/`.
+- Once the hook exists, import it in `CoursePicker.tsx` and replace the static `[[], false]` with the real hook call.
 
-- You should look at [this example](https://github.com/NIAEFEUP/tts-fe/blob/9a13f453fd4a311087909419943c5c3582d4141e/src/hooks/useVerifyCourseUnitHashes.tsx#L2), that uses the `useSwr` hook.
+**Concept practised:** Custom hooks and `useSWR` — how React fetches data from a backend.
 
-- You should create a file, for example, named `useCourseUnits.tsx` where you call the api endpoint which is `getCoursesByMajorId(Number(id))`
+---
 
-- This has the goal of understanding how to create a custom hook like it is specified [here](https://slides.niaefeup.pt/react-nextjs-workshop/#25)
+## Bug 3 — The option name doesn't update when switching options
+
+**What you see:** When you switch between options, the name shown in the input (e.g. "Option 1", "Option 2") doesn't update. It keeps showing the name of whichever option was active when the page loaded.
+
+**What to investigate:** There is a component called `SelectedOptionController` that renders the name input. It stores the name in a local state variable called `optionName`. The problem is that `optionName` is never updated when the selected option changes.
+
+**Hints:**
+- Open `src/components/planner/sidebar/SelectedOptionController.tsx`.
+- Find where `optionName` is defined with `useState`.
+- After that line, something is missing. You need to add a `useEffect` that runs whenever `selectedOption` or `multipleOptions` changes, and inside it calls `setOptionName(multipleOptions[selectedOption].name)`.
+- A `useEffect` with dependencies looks like this:
+  ```tsx
+  useEffect(() => {
+    // runs when any value in the array below changes
+  }, [dep1, dep2])
+  ```
+
+**Concept practised:** `useEffect` — how React reacts to state changes and keeps derived values in sync.
+
+---
+
+## Done?
+
+If all three bugs are fixed:
+- Switching options updates the schedule
+- Selecting a major shows its course units
+- Switching options updates the name in the input
+
+Well done! Have a look at the [File Structure](File-Structure) page for a deeper tour of the codebase, and check out the [Contributing](Contributing) guide when you're ready to open your first PR.
