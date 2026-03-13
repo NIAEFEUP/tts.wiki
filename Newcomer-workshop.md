@@ -1,5 +1,3 @@
-# Newcomer Workshop 2025
-
 Welcome! This workshop gets you inside the TTS codebase by fixing three real bugs that were introduced on purpose. Each bug teaches you a core React concept. By the end you will have used `useState`, `useEffect`, and a custom hook with `useSWR`.
 
 Before starting, read the [File Structure](File-Structure) page — especially the React primer at the top.
