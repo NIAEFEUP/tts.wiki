@@ -1,5 +1,3 @@
-# Running the Project (Frontend)
-
 This page covers **frontend** setup only. To run the full stack you also need the backend — follow the [backend setup guide](https://github.com/NIAEFEUP/tts-be/wiki/Running-the-project) once the frontend is running.
 
 > **Before you start:** Make sure you have been added to the NIAEFEUP GitHub organisation. If you haven't, ask a coordinator.
