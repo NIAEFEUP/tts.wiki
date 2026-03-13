@@ -1,5 +1,3 @@
-# File Structure
-
 This page explains how the TTS frontend codebase is organised and what each folder is for. If you are new to React, read the **React primer** section first — it will make everything else click faster.
 
 ---
