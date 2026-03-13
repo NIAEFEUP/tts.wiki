@@ -18,29 +18,47 @@ cd tts-fe
 # 2. Switch to the workshop branch
 git checkout newcomer-workshop-2025
 
-# 3. Copy the env file and fill in VITE_APP_BACKEND_URL
+# 3. Copy the env file
 cp .env.example .env
+# Set VITE_APP_BACKEND_URL=https://tts-dev.niaefeup.pt/api and VITE_APP_FEDERATED_AUTH=0
 
 # 4. Run the app
 npm install
 npm run dev
 ```
 
-Open `http://localhost:3100` in your browser. You should see the TTS planner — but it's broken in three ways. Your job is to find and fix each one.
+Open `http://localhost:3100` in your browser. The app loads but three things are broken. Your job is to find and fix them.
 
 ---
 
 ## Bug 1 — Switching between options does nothing
 
-**What you see:** The planner has multiple timetable "options" (Option 1, Option 2, …). Clicking a different option should update the schedule shown on screen. But nothing happens — it always shows Option 1 no matter which one you click.
+The planner lets you have multiple timetable "options" (Option 1, Option 2, …). Clicking a different option should update the schedule on screen. Right now nothing changes — it always shows the first option.
 
-**What to investigate:** Find where `selectedOption` is defined. It should be a piece of React state whose value changes when the user clicks a different option.
+<details>
+<summary>Hint 1</summary>
 
-**Hints:**
-- Open `src/contexts/CombinedProvider.tsx`.
-- Look for `selectedOption`. It should be defined with `useState`. Is it?
-- A `useState` call looks like this: `const [value, setValue] = useState(initialValue)`.
-- The initial value should come from `StorageAPI.getSelectedOptionStorage()`.
+Open `src/contexts/CombinedProvider.tsx` and look for where `selectedOption` is defined.
+
+</details>
+
+<details>
+<summary>Hint 2</summary>
+
+`selectedOption` should be a piece of React state created with `useState`. Check if it actually is, or if it has been replaced with something else.
+
+</details>
+
+<details>
+<summary>Hint 3</summary>
+
+A `useState` call looks like this:
+```tsx
+const [value, setValue] = useState(initialValue)
+```
+The initial value should come from `StorageAPI.getSelectedOptionStorage()`.
+
+</details>
 
 **Concept practised:** `useState` — how React tracks values that change over time.
 
@@ -48,18 +66,38 @@ Open `http://localhost:3100` in your browser. You should see the TTS planner —
 
 ## Bug 2 — The course list is always empty
 
-**What you see:** When you open the "Unidades Curriculares" modal and select a course (major), no course units appear. The list stays empty.
+When you open "Unidades Curriculares" and select a course (major), no course units appear. The list stays empty regardless of what you pick.
 
-**What to investigate:** The component that shows courses is `CoursePicker`. It should be fetching course units from the backend using a custom hook. Find where that fetch is supposed to happen.
+<details>
+<summary>Hint 1</summary>
 
-**Hints:**
-- Open `src/components/planner/sidebar/sessionController/CoursePicker.tsx`.
-- Find the line that defines `courseUnits` and `loadingCourseUnits`. What is it returning right now?
-- It should be calling a hook called `useCourseUnits`. Look at `src/hooks/` — does that file exist?
-- If it doesn't exist, you need to create it. It should use `useSWR` to call `getCoursesByMajorId(id)` from the API.
-- Look at an existing hook like `src/hooks/useVerifyCourseUnitHashes.tsx` for an example of how `useSWR` is used.
-- The API function you need is `getCoursesByMajorId` from `src/api/`.
-- Once the hook exists, import it in `CoursePicker.tsx` and replace the static `[[], false]` with the real hook call.
+Open `src/components/planner/sidebar/sessionController/CoursePicker.tsx`. Find the line that defines `courseUnits` and `loadingCourseUnits`. What is it currently returning?
+
+</details>
+
+<details>
+<summary>Hint 2</summary>
+
+It should be calling a custom hook named `useCourseUnits`. Check `src/hooks/` — does that file exist?
+
+</details>
+
+<details>
+<summary>Hint 3</summary>
+
+You need to create `src/hooks/useCourseUnits.tsx`. It should use `useSWR` to call `getCoursesByMajorId(id)` from the API. Look at `src/hooks/useVerifyCourseUnitHashes.tsx` for an example of how `useSWR` is used.
+
+</details>
+
+<details>
+<summary>Hint 4</summary>
+
+Once the hook exists, import it in `CoursePicker.tsx` and replace the static `[[], false]` with the real hook call:
+```tsx
+const { courseUnits, loading: loadingCourseUnits } = useCourseUnits(selectedMajor ? selectedMajor.id : null)
+```
+
+</details>
 
 **Concept practised:** Custom hooks and `useSWR` — how React fetches data from a backend.
 
@@ -67,22 +105,36 @@ Open `http://localhost:3100` in your browser. You should see the TTS planner —
 
 ## Bug 3 — The option name doesn't update when switching options
 
-**What you see:** When you switch between options, the name shown in the input (e.g. "Option 1", "Option 2") doesn't update. It keeps showing the name of whichever option was active when the page loaded.
+When you switch between options, the name shown in the input (e.g. "Option 1", "Option 2") stays stuck on the name of whichever option was active when the page loaded.
 
-**What to investigate:** There is a component called `SelectedOptionController` that renders the name input. It stores the name in a local state variable called `optionName`. The problem is that `optionName` is never updated when the selected option changes.
+<details>
+<summary>Hint 1</summary>
 
-**Hints:**
-- Open `src/components/planner/sidebar/SelectedOptionController.tsx`.
-- Find where `optionName` is defined with `useState`.
-- After that line, something is missing. You need to add a `useEffect` that runs whenever `selectedOption` or `multipleOptions` changes, and inside it calls `setOptionName(multipleOptions[selectedOption].name)`.
-- A `useEffect` with dependencies looks like this:
-  ```tsx
-  useEffect(() => {
-    // runs when any value in the array below changes
-  }, [dep1, dep2])
-  ```
+Open `src/components/planner/sidebar/SelectedOptionController.tsx`. Find where `optionName` is defined with `useState`.
 
-**Concept practised:** `useEffect` — how React reacts to state changes and keeps derived values in sync.
+</details>
+
+<details>
+<summary>Hint 2</summary>
+
+`optionName` is initialised once when the component mounts, but it's never updated afterwards. You need to add something that re-syncs it whenever the selected option changes. Which React hook runs code in response to a value changing?
+
+</details>
+
+<details>
+<summary>Hint 3</summary>
+
+A `useEffect` with dependencies looks like this:
+```tsx
+useEffect(() => {
+  // runs whenever dep1 or dep2 changes
+}, [dep1, dep2])
+```
+Inside the effect, call `setOptionName(multipleOptions[selectedOption].name)`. The dependencies should be `selectedOption` and `multipleOptions`.
+
+</details>
+
+**Concept practised:** `useEffect` — how React keeps derived values in sync when state changes.
 
 ---
 
