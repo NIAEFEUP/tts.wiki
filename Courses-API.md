@@ -1,5 +1,3 @@
-# Courses API
-
 > Read-only course catalog and the course → course-unit edge. **Status: current.** Part of the
 > [API Catalog](API-Catalog).
 
