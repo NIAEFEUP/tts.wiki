@@ -1,6 +1,6 @@
 ## TTS — Time Table Selector
 
-**[Home](Home)** · **[Glossary](Glossary)**
+**[Home](Home)**
 
 ---
 
