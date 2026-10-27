@@ -48,8 +48,8 @@
 ### 05 · Backend
 
 - [Error handling](Error-handling)
+- [Validation](Validation)
 - *Directory tour*
-- *Validation*
 - *Repositories*
 - *Testing*
 - *Email*
