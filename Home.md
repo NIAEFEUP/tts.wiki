@@ -2,7 +2,7 @@
 
 **TTS** lets FEUP students explore every valid combination of class schedules before the semester
 starts. Pick your course units, choose classes, and the planner shows the timetables that actually
-fit. Built and maintained by [NIAEFEUP](https://ni.fe.up.pt).
+fit. Built and maintained by [NIFEUP](https://ni.fe.up.pt).
 
 | | |
 | --- | --- |
