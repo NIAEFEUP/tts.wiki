@@ -30,8 +30,8 @@
 - [Request lifecycle](Request-lifecycle)
 - [Frontend architecture](Frontend-architecture)
 - [Auth & sessions](Auth-and-sessions)
-- *Domain model*
-- *SIGARRA SDK*
+- [Domain model](Domain-model)
+- [SIGARRA SDK](Sigarra-SDK)
 - *Real-time collaboration*
 
 ### 04 · API
