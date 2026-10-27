@@ -12,16 +12,16 @@ TTS uses a **server-side session cookie**. There is no JWT, no bearer token, and
 
 ```
 Browser                    TTS API                         SIGARRA (OIDC)
-  │  GET /v1/auth/login      │                                  │
+  │  GET /v1/auth/login       │                                   │
   │ ───────────────────────▶ │ 302 ───────────────────────────▶ │
-  │                          │                                  │
-  │  GET /v1/auth/callback?code=…&state=…                       │
+  │                           │                                   │
+  │  GET /v1/auth/callback?code=…&state=…                         │
   │ ───────────────────────▶ │ exchange code ─────────────────▶ │
-  │                          │ ◀───────────────── user claims   │
-  │                          │ upsert user, create session      │
-  │ ◀── 302 + Set-Cookie ─── │                                  │
-  │  GET /v1/auth/me         │                                  │
-  │ ───────────────────────▶ │ resolve cookie → user            │
+  │                           │ ◀───────────────── user claims   │
+  │                           │ upsert user, create session       │
+  │ ◀── 302 + Set-Cookie ─── │                                   │
+  │  GET /v1/auth/me          │                                   │
+  │ ───────────────────────▶ │ resolve cookie → user             │
 ```
 
 `GET /v1/auth/login` stores two short-lived cookies before redirecting:
