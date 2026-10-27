@@ -27,8 +27,8 @@
 
 - [Overview](Architecture-overview)
 - [Backend layers](Backend-layers)
-- *Request lifecycle*
-- *Frontend architecture*
+- [Request lifecycle](Request-lifecycle)
+- [Frontend architecture](Frontend-architecture)
 - *Auth & sessions*
 - *Domain model*
 - *SIGARRA SDK*
