@@ -29,7 +29,7 @@
 - [Backend layers](Backend-layers)
 - [Request lifecycle](Request-lifecycle)
 - [Frontend architecture](Frontend-architecture)
-- *Auth & sessions*
+- [Auth & sessions](Auth-and-sessions)
 - *Domain model*
 - *SIGARRA SDK*
 - *Real-time collaboration*
