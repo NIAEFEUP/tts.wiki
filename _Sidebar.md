@@ -32,7 +32,7 @@
 - [Auth & sessions](Auth-and-sessions)
 - [Domain model](Domain-model)
 - [SIGARRA SDK](Sigarra-SDK)
-- *Real-time collaboration*
+- [Real-time collaboration](Real-time-collaboration)
 
 ### 04 · API
 
@@ -47,8 +47,8 @@
 
 ### 05 · Backend
 
+- [Error handling](Error-handling)
 - *Directory tour*
-- *Error handling*
 - *Validation*
 - *Repositories*
 - *Testing*
