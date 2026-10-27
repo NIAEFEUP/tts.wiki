@@ -6,8 +6,8 @@
 
 ### 00 · Orientation
 
-- [What is TTS](What-is-TTS)
-- [Reading paths](Reading-paths)
+- [What is TTS](What-is-TTS%3F)
+- [Reading paths](Reading-Paths)
 - [Glossary](Glossary)
 
 ### 01 · Getting started
@@ -24,29 +24,29 @@
 
 ### 03 · Architecture
 
-- [Overview](Architecture-overview)
-- [Backend layers](Backend-layers)
-- [Request lifecycle](Request-lifecycle)
-- [Frontend architecture](Frontend-architecture)
-- [Auth & sessions](Auth-and-sessions)
-- [Domain model](Domain-model)
+- [Overview](Architecture-Overview)
+- [Backend layers](Backend-Layers)
+- [Request lifecycle](Request-Lifecicle)
+- [Frontend architecture](Frontend-Architecture)
+- [Auth & sessions](Auth-&-Sessions)
+- [Domain model](Domain-Model)
 - [SIGARRA SDK](Sigarra-SDK)
-- [Real-time collaboration](Real-time-collaboration)
+- [Real-time collaboration](Real%E2%80%90time-collaboration-(WIP))
 
 ### 04 · API
 
 - [API Catalog](API-Catalog)
-- [Adding an endpoint](Adding-an-endpoint)
+- [Adding an endpoint](Adding-an-Endpoint)
 - [Auth](Auth-API)
 - [Faculties](Faculties-API)
 - [Courses](Courses-API)
-- [Course units](Course-units-API)
+- [Course units](Course-Units-API)
 - [Planned endpoints](Planned-endpoints)
 - *Legacy route map*
 
 ### 05 · Backend
 
-- [Directory tour](Directory-tour)
+- [Directory tour](Backend-Directory-Tour)
 - [Error handling](Error-handling)
 - [Validation](Validation)
 - [Repositories](Repositories)
@@ -55,15 +55,15 @@
 
 ### 06 · Database
 
-- [Contract & migrations](Contract-and-migrations)
+- [Contract & migrations](Contract-&-Migrations)
 - [Seeding](Seeding)
 - [Diagnostics](Diagnostics)
-- [Data model](Data-model)
-- [Legacy schema mapping](Legacy-schema-mapping)
+- [Data model](Data-Models)
+- [Legacy schema mapping](Legacy-Schema-Mapping)
 
 ### 07 · Frontend
 
-- [Directory tour](Frontend-directory-tour)
+- [Directory tour](Frontend-Diretory-Tour)
 - *Routing*
 - *State & contexts*
 - *Data fetching*
