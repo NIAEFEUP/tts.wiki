@@ -1,5 +1,3 @@
-# Planned endpoints
-
 > **🚧 None of these routes exist.** They are the agreed design for the next stages of the backend,
 > kept in one place so nobody mistakes them for a contract. **Do not build a client against them.**
 
