@@ -21,7 +21,6 @@
 ### 02 · Contributing
 
 - [Contributing guide](https://github.com/NIAEFEUP/tts/blob/HEAD/.github/CONTRIBUTING.md)
-- *Workflow · Branching · Commits · PRs · Code standards* — covered by the guide
 
 ### 03 · Architecture
 
@@ -89,7 +88,7 @@
 
 ### 10 · Archive
 
-- *Cutover issues*
+- [State Variables Structure](State-variables-structure)
 
 ---
 
