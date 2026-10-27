@@ -26,7 +26,7 @@
 ### 03 · Architecture
 
 - [Overview](Architecture-overview)
-- *Backend layers*
+- [Backend layers](Backend-layers)
 - *Request lifecycle*
 - *Frontend architecture*
 - *Auth & sessions*
