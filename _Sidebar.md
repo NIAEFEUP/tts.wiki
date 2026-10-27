@@ -52,13 +52,16 @@
 - [Validation](Validation)
 - [Repositories](Repositories)
 - [Testing](Testing)
+- *Repositories*
+- *Testing*
 - *Email*
 
 ### 06 · Database
 
-- *Contract & migrations*
-- *Data model*
-- *Seeding*
+- [Contract & migrations](Contract-and-migrations)
+- [Seeding](Seeding)
+- [Diagnostics](Diagnostics)
+- [Data model](Data-model)
 - *Diagnostics*
 - *Legacy schema mapping*
 
