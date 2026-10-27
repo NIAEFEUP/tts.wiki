@@ -60,7 +60,7 @@
 - [Diagnostics](Diagnostics)
 - [Data model](Data-model)
 - *Diagnostics*
-- *Legacy schema mapping*
+- [Legacy schema mapping](Legacy-schema-mapping)
 
 ### 07 · Frontend
 
