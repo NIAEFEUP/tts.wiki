@@ -1,5 +1,3 @@
-# Request lifecycle
-
 > One HTTP request, traced end to end: CORS, routing, validation, session resolution, the handler,
 > response validation, and how every failure becomes `{ error, code }`. **Status: current.**
 
