@@ -6,9 +6,9 @@
 
 ### 00 · Orientation
 
+- [What is TTS](What-is-TTS)
+- [Reading paths](Reading-paths)
 - [Glossary](Glossary)
-- *What is TTS — on [Home](Home)*
-- *Reading paths — on [Home](Home)*
 
 ### 01 · Getting started
 
