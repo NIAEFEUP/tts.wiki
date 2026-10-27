@@ -31,7 +31,7 @@
 - [Auth & sessions](Auth-&-Sessions)
 - [Domain model](Domain-Model)
 - [SIGARRA SDK](Sigarra-SDK)
-- [Real-time collaboration](Real%E2%80%90time-collaboration-(WIP))
+- [Real-time collaboration](Real%E2%80%90time-collaboration-%28WIP%29)
 
 ### 04 · API
 
@@ -64,7 +64,7 @@
 ### 07 · Frontend
 
 - [Directory tour](Frontend-Diretory-Tour)
-- *Routing*
+- [Routing](Routing)
 - *State & contexts*
 - *Data fetching*
 - *Planner*
