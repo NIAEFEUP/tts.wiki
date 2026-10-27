@@ -3,9 +3,7 @@
 > The index of the HTTP API: what is live today, how requests and errors are shaped, and where the
 > designed-but-unbuilt routes live. **Status: current.** Only the routes marked ✅ exist.
 
-The backend is an **Elysia** app running on Bun. The full design — including everything that is not
-built yet — is in
-[`apps/backend/docs/endpoints.md`](https://github.com/NIAEFEUP/tts/blob/HEAD/apps/backend/docs/endpoints.md).
+The backend is an **Elysia** app running on Bun.
 
 ## Base URL
 
