@@ -33,9 +33,9 @@ fit. Built and maintained by [NIAEFEUP](https://ni.fe.up.pt).
 
 ## About this wiki
 
-Pages live in `docs/wiki/` and are reviewed in the same PR as the code they describe. 
-Status markers:`✅` implemented · `🧪` untested · `🚧` planned · `🔁` compat · `🗑` dropped. 
-The page plan and what is still missing are tracked in [#931](https://github.com/NIAEFEUP/tts/issues/931).
+- Pages live in `docs/wiki/` and are reviewed in the same PR as the code they describe. 
+- Status markers:`✅` implemented · `🧪` untested · `🚧` planned · `🔁` compat · `🗑` dropped. 
+- The page plan and what is still missing are tracked in [#931](https://github.com/NIAEFEUP/tts/issues/931).
 
 ## Help
 
