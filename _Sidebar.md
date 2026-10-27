@@ -65,11 +65,11 @@
 
 - [Directory tour](Frontend-Diretory-Tour)
 - [Routing](Routing)
-- *State & contexts*
-- *Data fetching*
-- *Planner*
-- *Exchange*
-- *Styling*
+- [State & contexts](State-&-Contexts)
+- [Data fetching](Data-Fetching)
+- [Planner](Planner)
+- [Exchange](Exchange)
+- [Styling](Styling)
 
 ### 08 · Operations
 
