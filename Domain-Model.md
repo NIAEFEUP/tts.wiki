@@ -11,16 +11,16 @@ tables have **no API yet** — see [Planned endpoints](Planned-endpoints).
 erDiagram
   User ||--o{ Session : has
   User ||--o{ Enrollment : holds
-  Class ||--o{ Enrollment : contains
+  ClassRecord ||--o{ Enrollment : contains
 
   Faculty ||--o{ FacultyCourse : offers
   Course ||--o{ FacultyCourse : offered_in
   Course ||--o{ CourseUnit : offers
   CourseUnit ||--o{ Occurrence : occurs_as
   Course ||--o{ Occurrence : runs
-  Occurrence ||--o{ Class : has
+  Occurrence ||--o{ ClassRecord : has
   Occurrence ||--o{ ExchangePeriod : opens
-  Class ||--o{ SlotClass : scheduled
+  ClassRecord ||--o{ SlotClass : scheduled
   ScheduleSlot ||--o{ SlotClass : assigned
   ScheduleSlot ||--o{ SlotProfessor : taught_by
   Professor ||--o{ SlotProfessor : teaches
@@ -42,6 +42,9 @@ erDiagram
   User ||--o{ StudentCourseMetadata : has
   Course ||--o{ StudentCourseMetadata : metadata
 ```
+
+> `ClassRecord` is the `Class` table. Mermaid's ER parser reserves `class`, so the diagram uses an
+> alias for that one entity.
 
 ## Identity and student state
 
