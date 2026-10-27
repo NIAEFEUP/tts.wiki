@@ -29,7 +29,7 @@ Built and maintained by **[NIFEUP](https://ni.fe.up.pt)**.
 | **Work on the backend** | [Tech stack](../../apps/backend/docs/tech-stack.md) · [Database](../../apps/backend/docs/database.md) |
 | **Work on the frontend** | The frontend guide is 🚧 — start from `apps/frontend/src` |
 | **Deploy or operate it** | [Docker section of the README](../../README.md#docker); ops pages are 🚧 |
-| **Learn the domain language** | Glossary is 🚧 — `course` ≠ `course unit` ≠ `occurrence` ≠ `class` |
+| **Learn the domain language** | [Glossary](https://github.com/NIAEFEUP/tts/blob/HEAD/docs/wiki/00-orientation/glossary.md) — `course` ≠ `course unit` ≠ `occurrence` ≠ `class` |
 
 > Pages marked 🚧 are still being written. The full inventory, including every missing page, lives in
 > the [wiki tracker](TODO.md). If a topic you need is not there yet, open an issue — that is how it
