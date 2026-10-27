@@ -36,8 +36,8 @@
 
 ### 04 · API
 
-- *Catalog — conventions + status table*
-- *Adding an endpoint*
+- [API Catalog](API-Catalog)
+- [Adding an endpoint](Adding-an-endpoint)
 - *Auth*
 - *Faculties*
 - *Courses*
