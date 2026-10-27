@@ -59,12 +59,11 @@
 - [Seeding](Seeding)
 - [Diagnostics](Diagnostics)
 - [Data model](Data-model)
-- *Diagnostics*
 - [Legacy schema mapping](Legacy-schema-mapping)
 
 ### 07 · Frontend
 
-- *Directory tour*
+- [Directory tour](Frontend-directory-tour)
 - *Routing*
 - *State & contexts*
 - *Data fetching*
