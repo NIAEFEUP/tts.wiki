@@ -25,7 +25,7 @@
 
 ### 03 · Architecture
 
-- *Overview*
+- [Overview](Architecture-overview)
 - *Backend layers*
 - *Request lifecycle*
 - *Frontend architecture*
@@ -42,12 +42,7 @@
 - [Faculties](Faculties-API)
 - [Courses](Courses-API)
 - [Course units](Course-units-API)
-- *Occurrences*
-- *Users & planner*
-- *Exchanges*
-- *Admin*
-- *Enrollment requests*
-- *Planned endpoints*
+- [Planned endpoints](Planned-endpoints)
 - *Legacy route map*
 
 ### 05 · Backend
