@@ -52,8 +52,6 @@
 - [Validation](Validation)
 - [Repositories](Repositories)
 - [Testing](Testing)
-- *Repositories*
-- *Testing*
 - *Email*
 
 ### 06 · Database
