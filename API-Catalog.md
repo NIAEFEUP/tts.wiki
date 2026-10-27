@@ -1,7 +1,11 @@
+# API Catalog
+
 > The index of the HTTP API: base URL, auth model, error contract, conventions, and every live route
 > in one table. **Status: current.** Only routes marked ✅ exist; shapes live on the per-resource pages.
 
-The backend is an **Elysia** app running on Bun.
+The backend is an **Elysia** app running on Bun. The full design — including everything that is not
+built yet — is in
+[`apps/backend/docs/endpoints.md`](https://github.com/NIAEFEUP/tts/blob/HEAD/apps/backend/docs/endpoints.md).
 
 ## Base URL
 
@@ -177,4 +181,4 @@ and `/openapi/json` is meant to be caught automatically — see
 
 ---
 
-*Last verified: 2026-10-27 · source: `docs/wiki/04-api/README.md`*
+*Last verified: 2026-10-27*
