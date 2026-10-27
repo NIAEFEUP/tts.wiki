@@ -38,10 +38,10 @@
 
 - [API Catalog](API-Catalog)
 - [Adding an endpoint](Adding-an-endpoint)
-- *Auth*
-- *Faculties*
-- *Courses*
-- *Course units*
+- [Auth](Auth-API)
+- [Faculties](Faculties-API)
+- [Courses](Courses-API)
+- [Course units](Course-units-API)
 - *Occurrences*
 - *Users & planner*
 - *Exchanges*
