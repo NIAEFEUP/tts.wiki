@@ -47,10 +47,11 @@
 
 ### 05 · Backend
 
+- [Directory tour](Directory-tour)
 - [Error handling](Error-handling)
 - [Validation](Validation)
 - [Repositories](Repositories)
-- *Directory tour*
+- [Testing](Testing)
 - *Repositories*
 - *Testing*
 - *Email*
