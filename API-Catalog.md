@@ -1,5 +1,3 @@
-# API Catalog
-
 > The index of the HTTP API: base URL, auth model, error contract, conventions, and every live route
 > in one table. **Status: current.** Only routes marked ✅ exist; shapes live on the per-resource pages.
 
