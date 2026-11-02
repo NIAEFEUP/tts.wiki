@@ -12,11 +12,10 @@
 
 ### 01 · Getting started
 
-- *Local setup*
-- *Environment variables*
-- *Auth in development*
-- *Troubleshooting*
-- *Newcomer workshop*
+- [Local setup](Local-Setup)
+- [Environment variables](Environments)
+- [Auth in development](Auth-in-development)
+- [Troubleshooting](Troubleshooting)
 
 ### 02 · Contributing
 
