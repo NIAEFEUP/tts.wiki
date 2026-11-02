@@ -89,5 +89,3 @@
 ---
 
 [README](https://github.com/NIAEFEUP/tts/blob/HEAD/README.md) · [Contributing](https://github.com/NIAEFEUP/tts/blob/HEAD/.github/CONTRIBUTING.md) · [Issues](https://github.com/NIAEFEUP/tts/issues) · [Roadmap](https://github.com/NIAEFEUP/tts/issues/931)
-
-*Italic pages are planned; they become links when written.*
