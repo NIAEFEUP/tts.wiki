@@ -41,7 +41,7 @@
 - [Courses](Courses-API)
 - [Course units](Course-Units-API)
 - [Planned endpoints](Planned-endpoints)
-- *Legacy route map*
+- [Legacy route map](Legacy-Route-Map)
 
 ### 05 · Backend
 
@@ -50,7 +50,7 @@
 - [Validation](Validation)
 - [Repositories](Repositories)
 - [Testing](Testing)
-- *Email*
+- [Email](Email)
 
 ### 06 · Database
 
