@@ -263,4 +263,4 @@ sent by any `/v1` route today.
 
 ---
 
-*Last verified: 2026-11-02 · source: `docs/wiki/09-decisions/README.md`*
+*Last verified: 2026-11-02*
