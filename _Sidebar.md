@@ -73,7 +73,7 @@
 
 ### 08 · Operations
 
-- *Environments*
+- [Environments](Environments)
 - *CI*
 - *Deployment*
 - *Monitoring*
