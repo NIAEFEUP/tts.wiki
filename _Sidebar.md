@@ -81,7 +81,7 @@
 
 ### 09 · Decisions
 
-- *Decision records (ADRs)*
+- [Decision records](Decision-Records)
 
 ### 10 · Archive
 
