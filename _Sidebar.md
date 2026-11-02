@@ -75,9 +75,9 @@
 
 - [Environments](Environments)
 - [CI](CI)
-- *Deployment*
-- *Monitoring*
-- *Runbooks*
+- [Deployment](Deployment)
+- [Monitoring](Monitoring)
+- [Runbooks](Runbooks)
 
 ### 09 · Decisions
 
