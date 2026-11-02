@@ -1,5 +1,3 @@
-# Deployment
-
 > How the two images are built, what runs inside them, and the release/rollback flow.
 > **Status: current.** Platform-side rollout is owned by Niployments; this page covers the repo side.
 
