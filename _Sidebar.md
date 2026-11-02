@@ -74,7 +74,7 @@
 ### 08 · Operations
 
 - [Environments](Environments)
-- *CI*
+- [CI](CI)
 - *Deployment*
 - *Monitoring*
 - *Runbooks*
